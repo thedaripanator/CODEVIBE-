@@ -2,7 +2,7 @@
 
 This leaderboard is generated automatically for `thedaripanator/CODEVIBE-` by GitHub Actions.
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## Scoring
 
@@ -30,9 +30,9 @@ Last updated: 2026-12-29
 | 14 | [@savniagrawal1701](https://github.com/savniagrawal1701) | 14 | 7 | 0 | 0 |
 | 15 | [@tazmeen24](https://github.com/tazmeen24) | 14 | 7 | 0 | 0 |
 | 16 | [@indresh404](https://github.com/indresh404) | 12 | 6 | 0 | 0 |
-| 17 | [@Mahi-19-design](https://github.com/Mahi-19-design) | 12 | 6 | 0 | 0 |
-| 18 | [@niharika270608](https://github.com/niharika270608) | 12 | 6 | 0 | 0 |
-| 19 | [@simran-nitj](https://github.com/simran-nitj) | 12 | 6 | 0 | 0 |
+| 17 | [@itssimx](https://github.com/itssimx) | 12 | 6 | 0 | 0 |
+| 18 | [@Mahi-19-design](https://github.com/Mahi-19-design) | 12 | 6 | 0 | 0 |
+| 19 | [@niharika270608](https://github.com/niharika270608) | 12 | 6 | 0 | 0 |
 | 20 | [@YashvardhanJani](https://github.com/YashvardhanJani) | 12 | 6 | 0 | 0 |
 | 21 | [@advikdivekar](https://github.com/advikdivekar) | 10 | 5 | 0 | 0 |
 | 22 | [@anujsharma8d](https://github.com/anujsharma8d) | 10 | 5 | 0 | 0 |
